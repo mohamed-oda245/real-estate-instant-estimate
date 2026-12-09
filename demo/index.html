@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instant price range (sample property office) - starter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="banner" data-i18n="banner"></p>
+<header class="top"><strong class="brand" data-i18n="brand"></strong><button id="lang-toggle" type="button" data-i18n="lang.switch" style="margin-inline-start:auto"></button></header>
+<main>
+  <section class="hero"><h1 data-i18n="hero.title"></h1><p data-i18n="hero.lead"></p></section>
+  <form id="est">
+    <label><span data-i18n="f.area"></span>
+      <select name="area"><option value="newcairo" data-i18n="area.newcairo"></option><option value="zayed" data-i18n="area.zayed"></option><option value="maadi" data-i18n="area.maadi"></option><option value="nasrcity" data-i18n="area.nasrcity"></option></select></label>
+    <label><span data-i18n="f.type"></span>
+      <select name="type"><option value="apartment" data-i18n="type.apartment"></option><option value="duplex" data-i18n="type.duplex"></option><option value="villa" data-i18n="type.villa"></option></select></label>
+    <label><span data-i18n="f.size"></span><input name="size" type="number" inputmode="numeric" value="120" dir="ltr"></label>
+    <label><span data-i18n="f.condition"></span>
+      <select name="condition"><option value="finished" data-i18n="cond.finished"></option><option value="semi" data-i18n="cond.semi"></option><option value="core" data-i18n="cond.core"></option></select></label>
+    <button type="submit" data-i18n="f.go"></button>
+  </form>
+  <p id="err" role="alert" class="err"></p>
+  <section id="result" hidden>
+    <h2 data-i18n="res.title"></h2>
+    <p id="range" class="big"></p>
+    <h3 data-i18n="res.how"></h3>
+    <ul id="steps"></ul>
+    <p class="note" data-i18n="res.caveat"></p>
+    <form id="lead">
+      <h3 data-i18n="lead.title"></h3>
+      <label><span data-i18n="lead.phone"></span><input name="phone" inputmode="tel" dir="ltr" autocomplete="off"></label>
+      <button type="submit" data-i18n="lead.go"></button>
+      <p class="note" data-i18n="lead.note"></p>
+      <p id="lead-result" role="status"></p>
+    </form>
+  </section>
+</main>
+<footer data-i18n="footer"></footer>
+<script src="i18n.js"></script>
+<script src="formula.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
