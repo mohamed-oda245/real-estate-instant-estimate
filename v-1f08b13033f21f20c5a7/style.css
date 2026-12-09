@@ -1,0 +1,30 @@
+/* Logical properties only (inline-start/end), so one stylesheet serves LTR and RTL. */
+:root{--bg:#f6fafb;--ink:#14323a;--accent:#0c7c8c;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.banner{margin:0;padding:.5rem 1rem;background:#fff3cd;color:#5c4a00;font-size:.9rem;text-align:center}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem;padding:.75rem 1rem;border-block-end:1px solid #d5e3e6;background:var(--card)}
+.top nav{display:flex;gap:1rem;margin-inline-start:auto}
+.top a{color:var(--accent);text-decoration:none}
+button{font:inherit;padding:.5rem 1rem;border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:.4rem;cursor:pointer}
+#lang-toggle{background:#fff;color:var(--accent)}
+main{max-inline-size:60rem;margin-inline:auto;padding:1rem}
+.hero{padding-block:2rem;text-align:start}
+.hero h1{margin:0 0 .5rem;font-size:clamp(1.6rem,5vw,2.4rem)}
+.cta{display:inline-block;margin-block-start:.5rem;padding:.6rem 1.2rem;background:var(--accent);color:#fff;border-radius:.4rem;text-decoration:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+article{background:var(--card);padding:1rem;border:1px solid #d5e3e6;border-radius:.5rem;border-inline-start:4px solid var(--accent)}
+.price{font-weight:600}
+form{display:grid;gap:.75rem;max-inline-size:26rem}
+label{display:grid;gap:.25rem}
+input,select{font:inherit;padding:.5rem;border:1px solid #9bb5bb;border-radius:.4rem}
+.note{font-size:.85rem;color:#4b6870;margin:0}
+#form-result{min-block-size:1.5rem;font-weight:600}
+footer{padding:1rem;text-align:center;color:#4b6870;font-size:.9rem}
+#est{display:grid;gap:.75rem;max-inline-size:26rem}
+.big{font-size:clamp(1.3rem,5vw,1.9rem);font-weight:700;color:var(--accent);margin-block:.25rem}
+.err{color:#a11;font-weight:600;min-block-size:1.5rem;margin:0}
+#result{margin-block-start:1rem;padding:1rem;background:var(--card);border:1px solid #d5e3e6;border-radius:.5rem;border-inline-start:4px solid var(--accent)}
+#result[hidden]{display:none}
+#lead{margin-block-start:1rem}
+#lead-result{min-block-size:1.5rem;font-weight:600}
