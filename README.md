@@ -1,5 +1,7 @@
 # Instant price range for a property office (starter)
 
+[![tests](https://github.com/mohamed-oda245/real-estate-instant-estimate/actions/workflows/tests.yml/badge.svg)](https://github.com/mohamed-oda245/real-estate-instant-estimate/actions/workflows/tests.yml)
+
 A page a property office can put on its own site. A visitor picks area, property type, size and condition, and gets a **price range with the arithmetic shown**. They can then leave a phone number for the exact figure.
 
 **Live demo:** https://mohamed-oda245.github.io/real-estate-instant-estimate/demo/
@@ -40,6 +42,8 @@ Worked example (also a test): 100 m2 apartment, finished, New Cairo: 100 x 38,00
 node test/check.js                              # 24 checks, no dependencies
 node test/browser.mjs http://localhost:8000/    # 20 real-browser checks, needs puppeteer-core and Chrome
 ```
+
+`.github/workflows/tests.yml` runs `check.js` on every push: 24 checks, no dependencies. The suite was shown to fail before the badge went up: widening the range from 10% either side to 50% failed the worked example, which then read 1,900,000 to 5,700,000 instead of 3,400,000 to 4,200,000.
 
 `check.js` covers the formula (worked examples, ranges, monotonic size and condition, boundaries 40 and 600, blank, text and negative sizes, unknown options), copy parity between languages, placeholders, the disclaimers in both languages, logical CSS, and no external requests or sending. `browser.mjs` drives the page at 390 and 1280: picks options, checks the displayed range and the five reasoning lines, the language switch keeping the result, the size error, the callback result, and no horizontal overflow.
 
